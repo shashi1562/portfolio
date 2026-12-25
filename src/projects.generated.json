@@ -122,35 +122,5 @@
     "stars": 0,
     "updated": "2025-08-13T03:32:56Z",
     "order": 4
-  },
-  {
-    "id": "calculator",
-    "repo": "calculator",
-    "title": "Calculator",
-    "mark": "CA",
-    "summary": "A small, responsive Vue + TypeScript practice app — a calculator wired to a few public APIs that spin up a random identity, favourite dish and vehicle alongside it.",
-    "tone": [
-      "#1a9be6",
-      "#0f5fb4"
-    ],
-    "tech": [
-      "Vue 3",
-      "TypeScript",
-      "Vue Router",
-      "Vite"
-    ],
-    "bullets": [
-      "Typed component logic with vue-tsc in the build",
-      "Public APIs feeding randomised profile data",
-      "Responsive layout down to small phones"
-    ],
-    "metric": "Vue + TS",
-    "metricLabel": "practice build",
-    "feature": false,
-    "live": "https://shashi1562.github.io/calculator/",
-    "source": "https://github.com/shashi1562/calculator",
-    "stars": 0,
-    "updated": "2025-08-26T05:48:41Z",
-    "order": 5
   }
 ]

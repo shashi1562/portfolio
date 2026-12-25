@@ -3,12 +3,13 @@
   "_comment": [
     "Drives the 'Built With AI' section. Run `npm run sync:projects` (CI does it daily).",
     "A repo shows up ONLY if it has a live link (homepage, or GitHub Pages) and is not in `deny`.",
-    "Any NEW repo you push with a live link is picked up automatically — no code change needed.",
+    "Any NEW repo you push with a live link is picked up automatically \u2014 no code change needed.",
     "`overrides` just polishes the copy for repos you care about; everything else falls back to GitHub metadata."
   ],
   "deny": [
     "portfolio",
     "shashi1562",
+    "calculator",
     "birthday-wishes",
     "peerreview",
     "flight-ticket-booking",
@@ -20,13 +21,21 @@
       "feature": true,
       "title": "CineGuess",
       "mark": "CG",
-      "summary": "A cinema-themed multiplayer guessing game. Hangman rules, movie titles, 6 lives and a running clock — play a friend over a 6-character room code or take on the bot.",
-      "tone": ["#42d392", "#5cd9ff"],
-      "tech": ["Vue 3", "Pinia", "Firebase RTDB", "Vite"],
+      "summary": "A cinema-themed multiplayer guessing game. Hangman rules, movie titles, 6 lives and a running clock \u2014 play a friend over a 6-character room code or take on the bot.",
+      "tone": [
+        "#42d392",
+        "#5cd9ff"
+      ],
+      "tech": [
+        "Vue 3",
+        "Pinia",
+        "Firebase RTDB",
+        "Vite"
+      ],
       "metric": "Multiplayer",
       "metricLabel": "realtime game",
       "bullets": [
-        "Realtime rooms over Firebase Realtime Database — share a code, play on any device",
+        "Realtime rooms over Firebase Realtime Database \u2014 share a code, play on any device",
         "Bot opponent with two difficulty sub-modes",
         "Lives, streaks and a per-round timer driving the scoring",
         "Pinia stores keeping game state in sync across players"
@@ -38,12 +47,22 @@
       "title": "Psych!",
       "mark": "PS",
       "summary": "A realtime bluffing party game. Everyone gets the same question, writes a fake answer, and scores by fooling the room. Installable as a PWA and tested with Vitest.",
-      "tone": ["#8b6cff", "#f158d3"],
-      "tech": ["Vue 3", "Pinia", "Firebase", "Tailwind", "PWA", "Vitest"],
+      "tone": [
+        "#8b6cff",
+        "#f158d3"
+      ],
+      "tech": [
+        "Vue 3",
+        "Pinia",
+        "Firebase",
+        "Tailwind",
+        "PWA",
+        "Vitest"
+      ],
       "metric": "Party game",
-      "metricLabel": "write · vote · score",
+      "metricLabel": "write \u00b7 vote \u00b7 score",
       "bullets": [
-        "Phase-driven rounds — write, vote, reveal — synced live across every player",
+        "Phase-driven rounds \u2014 write, vote, reveal \u2014 synced live across every player",
         "Installable PWA via vite-plugin-pwa, works offline-first on mobile",
         "Tailwind design system with confetti-driven reveal moments",
         "Unit tested with Vitest + Vue Test Utils"
@@ -53,9 +72,18 @@
       "order": 3,
       "title": "Movie Explorer",
       "mark": "MX",
-      "summary": "A movie discovery app on the TMDB API — search, filter by genre and year, dig into details, and keep a favourites list that survives a refresh.",
-      "tone": ["#ffa15c", "#42d392"],
-      "tech": ["Nuxt 3", "Vue 3", "Pinia", "Axios", "Vitest"],
+      "summary": "A movie discovery app on the TMDB API \u2014 search, filter by genre and year, dig into details, and keep a favourites list that survives a refresh.",
+      "tone": [
+        "#ffa15c",
+        "#42d392"
+      ],
+      "tech": [
+        "Nuxt 3",
+        "Vue 3",
+        "Pinia",
+        "Axios",
+        "Vitest"
+      ],
       "metric": "TMDB",
       "metricLabel": "search + favourites",
       "bullets": [
@@ -68,9 +96,16 @@
       "order": 4,
       "title": "Truth & Dare",
       "mark": "TD",
-      "summary": "Spin-the-bottle, the web version. Spin, let it land, pick truth or dare, and get a random prompt — no install, no sign-up, built for passing a phone around.",
-      "tone": ["#ff6b6b", "#ffa15c"],
-      "tech": ["HTML", "CSS", "JavaScript"],
+      "summary": "Spin-the-bottle, the web version. Spin, let it land, pick truth or dare, and get a random prompt \u2014 no install, no sign-up, built for passing a phone around.",
+      "tone": [
+        "#ff6b6b",
+        "#ffa15c"
+      ],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
       "metric": "Zero deps",
       "metricLabel": "pure HTML/CSS/JS",
       "bullets": [
@@ -83,9 +118,17 @@
       "order": 5,
       "title": "Calculator",
       "mark": "CA",
-      "summary": "A small, responsive Vue + TypeScript practice app — a calculator wired to a few public APIs that spin up a random identity, favourite dish and vehicle alongside it.",
-      "tone": ["#1a9be6", "#0f5fb4"],
-      "tech": ["Vue 3", "TypeScript", "Vue Router", "Vite"],
+      "summary": "A small, responsive Vue + TypeScript practice app \u2014 a calculator wired to a few public APIs that spin up a random identity, favourite dish and vehicle alongside it.",
+      "tone": [
+        "#1a9be6",
+        "#0f5fb4"
+      ],
+      "tech": [
+        "Vue 3",
+        "TypeScript",
+        "Vue Router",
+        "Vite"
+      ],
       "metric": "Vue + TS",
       "metricLabel": "practice build",
       "bullets": [
