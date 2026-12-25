@@ -3,21 +3,50 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [master]
+  # Pick up any new repo that has gone live, without touching the code.
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
           cache: 'npm'
+
       - run: npm ci
+
+      - name: Sync projects from GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run sync:projects
+
+      - name: Commit refreshed project list
+        run: |
+          if [ -n "$(git status --porcelain src/projects.generated.json)" ]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/projects.generated.json
+            git commit -m "chore: sync projects from GitHub"
+            git push
+          else
+            echo "No project changes."
+          fi
+
       - run: npm run build
+
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

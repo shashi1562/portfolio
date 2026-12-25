@@ -1,3 +1,5 @@
+import projects from "./projects.generated.json";
+
 export default {
   person: {
     name: "Shashi Lokini",
@@ -45,101 +47,7 @@ export default {
       items: ["Responsive", "SEO", "Optimization", "REST"],
     },
   ],
-  projects: [
-    {
-      id: "dscool",
-      title: "Dscool",
-      summary:
-        "A full-cycle driving school platform — students track their training, instructors manage sessions, and admins oversee everything from one dashboard. Interaction triggered straight from the browser made it stand out.",
-      role: "Frontend Dev",
-      workedIn: "SEET",
-      tech: ["Vue.js", "Bootstrap", "Ionic", "REST APIs"],
-      metric: "Driving School",
-      metricLabel: "students + instructors",
-      mark: "DS",
-      tone: ["#42d392", "#5cd9ff"],
-      feature: true,
-      bullets: [
-        "Built responsive admin panel with Vue.js + Bootstrap",
-        "Integrated Ionic to trigger voice calls from browser to students",
-        "Modules for schedules, training routes, and performance feedback",
-        "Admin dashboard for instructor assignment and progress review",
-      ],
-    },
-    {
-      id: "heal",
-      title: "Heal Expert",
-      summary:
-        "A hospital appointment booking system that brings patients, doctors, and schedules together in one clean interface. Built with a strong focus on reusability and seamless API integration.",
-      role: "Frontend Dev",
-      workedIn: "SEET",
-      tech: ["Vue.js", "Vuetify", "REST APIs"],
-      metric: "Healthcare",
-      metricLabel: "appointment booking",
-      mark: "HX",
-      tone: ["#8b6cff", "#f158d3"],
-      bullets: [
-        "Developed and maintained responsive UI using Vue.js and Vuetify",
-        "Collaborated with backend team to integrate REST APIs",
-        "Built reusable components for dashboards, appointment calendars, and profiles",
-      ],
-    },
-    {
-      id: "miles",
-      title: "Miles Education",
-      summary:
-        "An internal admin dashboard for one of India's leading CPA prep platforms. Heavy data, complex tables, and a need for speed — handled with Tabulator and a clean Vuesax UI.",
-      role: "Frontend Dev",
-      workedIn: "SEET",
-      tech: ["Vue.js", "Vuesax", "Tabulator", "REST APIs"],
-      metric: "EdTech",
-      metricLabel: "admin dashboard",
-      mark: "ME",
-      tone: ["#ffa15c", "#42d392"],
-      bullets: [
-        "Developed and maintained dynamic UI components using Vue.js and Vuesax",
-        "Contributed to building the internal admin dashboard",
-      ],
-    },
-    {
-      id: "naukri-scraper",
-      title: "Naukri Scraper",
-      summary:
-        "A Chrome extension that eliminates manual HR grunt work — scrape candidate profiles off Naukri with one click and get a clean, ready-to-use CSV or Excel file instantly.",
-      role: "Developer",
-      workedIn: "SEET",
-      tech: ["JavaScript", "Chrome Extension API", "DOM", "CSV Export"],
-      metric: "Extension",
-      metricLabel: "HR recruitment tool",
-      mark: "NS",
-      tone: ["#ff6b6b", "#ffa15c"],
-      bullets: [
-        "Built a Chrome extension to scrape candidate profiles from Naukri listings",
-        "Parsed and structured candidate data — name, contact, skills, experience",
-        "Exported collected records as a downloadable CSV / Excel file",
-        "Designed for HR teams to streamline the candidate sourcing workflow",
-      ],
-    },
-    {
-      id: "go-with-gbi",
-      title: "Go With GBI",
-      summary:
-        "A travel itinerary booking platform built solo. Pixel-perfect, SEO-optimized. The kind of project that proves you don't always need a team to ship something solid.",
-      role: "Solo Dev",
-      workedIn: "GB International",
-      tech: ["Vue.js", "Bootstrap", "Vue Meta", "AWS", "Figma"],
-      metric: "Travel",
-      metricLabel: "itinerary booking platform",
-      mark: "GBI",
-      tone: ["#1a9be6", "#0f5fb4"],
-      bullets: [
-        "Translated Figma designs into pixel-perfect, fully responsive Vue components",
-        "Built and maintained a reusable component library across the platform",
-        "Implemented SEO optimization using Vue Meta for dynamic metadata handling",
-        "Improved page load performance through asset optimization and best practices",
-      ],
-    },
-  ],
+  projects,
   experience: [
     {
       year: String(new Date().getFullYear()),

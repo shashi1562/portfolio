@@ -9,16 +9,21 @@ import D from "../data.js";
       <div>
         <div class="section-num">03 – Selected work</div>
         <h2 style="margin-top: 12px">
-          Built With Great Teams.<br />
+          Built With AI.<br />
           <span style="color: var(--fg-muted); font-weight: 500"
-            >projects I contributed to across companies.</span
+            >side projects I shipped solo — every one of them live.</span
           >
         </h2>
       </div>
-      <a href="#contact" class="btn"
-        >Brief me on yours <AppIcon name="arrow"
+      <a
+        class="btn"
+        href="https://github.com/shashi1562?tab=repositories"
+        target="_blank"
+        rel="noopener noreferrer"
+        >All repos <AppIcon name="arrow"
       /></a>
     </div>
+
     <div class="projects-grid">
       <article
         v-for="(project, i) in D.projects"
@@ -55,9 +60,28 @@ import D from "../data.js";
         </div>
 
         <div>
-          <div class="proj-mark" :style="{ color: project.tone[0] }">
-            {{ project.mark }}
+          <div class="proj-top">
+            <div class="proj-mark" :style="{ color: project.tone[0] }">
+              {{ project.mark }}
+            </div>
+            <a
+              class="proj-live-tag"
+              :href="project.live"
+              target="_blank"
+              rel="noopener noreferrer"
+              :aria-label="`Open ${project.title} live`"
+            >
+              <span
+                class="proj-live-dot"
+                :style="{
+                  background: project.tone[0],
+                  boxShadow: `0 0 8px ${project.tone[0]}`,
+                }"
+              />
+              Live
+            </a>
           </div>
+
           <div style="margin-top: 22px">
             <h3
               :style="{
@@ -91,8 +115,8 @@ import D from "../data.js";
               </li>
             </ul>
           </div>
+
           <div class="proj-tags">
-            <span class="chip solid">{{ project.role }}</span>
             <span v-for="t in project.tech" :key="t" class="chip">{{ t }}</span>
           </div>
         </div>
@@ -104,9 +128,24 @@ import D from "../data.js";
             </div>
             <div class="proj-metric-label">{{ project.metricLabel }}</div>
           </div>
-          <a class="proj-cta">
-            {{ project.workedIn }} <AppIcon name="arrow" class="arrow" />
-          </a>
+          <div class="proj-links">
+            <a
+              class="proj-cta"
+              :href="project.live"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live demo <AppIcon name="arrow" class="arrow" />
+            </a>
+            <a
+              class="proj-cta proj-cta--ghost"
+              :href="project.source"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <AppIcon name="github" /> Code
+            </a>
+          </div>
         </div>
       </article>
     </div>
@@ -114,6 +153,51 @@ import D from "../data.js";
 </template>
 
 <style scoped>
+.proj-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.proj-live-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-strong);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  transition: color var(--t-fast), border-color var(--t-fast);
+}
+
+.proj-live-tag:hover {
+  color: var(--fg);
+  border-color: var(--fg-dim);
+}
+
+.proj-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  animation: proj-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes proj-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
 .proj-bullets {
   list-style: none;
   margin: 18px 0 0;
@@ -144,6 +228,27 @@ import D from "../data.js";
   height: 5px;
   border-radius: 50%;
   margin-top: 7px;
+}
+
+.proj-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.proj-cta--ghost {
+  color: var(--fg-muted);
+}
+
+.proj-cta--ghost:hover {
+  color: var(--fg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .proj-live-dot {
+    animation: none;
+  }
 }
 
 @media (max-width: 880px) {

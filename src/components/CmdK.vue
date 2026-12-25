@@ -10,11 +10,16 @@ const q = ref('')
 const active = ref(0)
 const inputRef = ref(null)
 
+const workSub = D.projects
+  .slice(0, 3)
+  .map((p) => p.title)
+  .join(', ')
+
 const items = [
   { key: '1', label: 'Hero', sub: 'Top of page', href: '#top' },
   { key: '2', label: 'About', sub: 'Background and stats', href: '#about' },
   { key: '3', label: 'Tech stack', sub: 'Frameworks, styling, tools', href: '#stack' },
-  { key: '4', label: 'Selected work', sub: 'Dscool, Heal Expert, Miles', href: '#work' },
+  { key: '4', label: 'Selected work', sub: workSub, href: '#work' },
   { key: '5', label: 'Experience', sub: 'Journeyfront – 2022', href: '#experience' },
   { key: '6', label: 'Process', sub: 'How I ship', href: '#process' },
   { key: '7', label: 'Education', sub: 'Degrees and certifications', href: '#education' },

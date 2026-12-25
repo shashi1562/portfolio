@@ -1,0 +1,156 @@
+[
+  {
+    "id": "cineguess",
+    "repo": "cineguess",
+    "title": "CineGuess",
+    "mark": "CG",
+    "summary": "A cinema-themed multiplayer guessing game. Hangman rules, movie titles, 6 lives and a running clock — play a friend over a 6-character room code or take on the bot.",
+    "tone": [
+      "#42d392",
+      "#5cd9ff"
+    ],
+    "tech": [
+      "Vue 3",
+      "Pinia",
+      "Firebase RTDB",
+      "Vite"
+    ],
+    "bullets": [
+      "Realtime rooms over Firebase Realtime Database — share a code, play on any device",
+      "Bot opponent with two difficulty sub-modes",
+      "Lives, streaks and a per-round timer driving the scoring",
+      "Pinia stores keeping game state in sync across players"
+    ],
+    "metric": "Multiplayer",
+    "metricLabel": "realtime game",
+    "feature": true,
+    "live": "https://shashi1562.github.io/cineguess/",
+    "source": "https://github.com/shashi1562/cineguess",
+    "stars": 0,
+    "updated": "2026-05-17T14:31:13Z",
+    "order": 1
+  },
+  {
+    "id": "psych-game",
+    "repo": "psych-game",
+    "title": "Psych!",
+    "mark": "PS",
+    "summary": "A realtime bluffing party game. Everyone gets the same question, writes a fake answer, and scores by fooling the room. Installable as a PWA and tested with Vitest.",
+    "tone": [
+      "#8b6cff",
+      "#f158d3"
+    ],
+    "tech": [
+      "Vue 3",
+      "Pinia",
+      "Firebase",
+      "Tailwind",
+      "PWA",
+      "Vitest"
+    ],
+    "bullets": [
+      "Phase-driven rounds — write, vote, reveal — synced live across every player",
+      "Installable PWA via vite-plugin-pwa, works offline-first on mobile",
+      "Tailwind design system with confetti-driven reveal moments",
+      "Unit tested with Vitest + Vue Test Utils"
+    ],
+    "metric": "Party game",
+    "metricLabel": "write · vote · score",
+    "feature": true,
+    "live": "https://shashi1562.github.io/psych-game/",
+    "source": "https://github.com/shashi1562/psych-game",
+    "stars": 0,
+    "updated": "2026-12-11T18:53:33Z",
+    "order": 2
+  },
+  {
+    "id": "Movie-Explorer",
+    "repo": "Movie-Explorer",
+    "title": "Movie Explorer",
+    "mark": "MX",
+    "summary": "A movie discovery app on the TMDB API — search, filter by genre and year, dig into details, and keep a favourites list that survives a refresh.",
+    "tone": [
+      "#ffa15c",
+      "#42d392"
+    ],
+    "tech": [
+      "Nuxt 3",
+      "Vue 3",
+      "Pinia",
+      "Axios",
+      "Vitest"
+    ],
+    "bullets": [
+      "Genre and year filtering over the TMDB catalogue",
+      "Favourites persisted with pinia-plugin-persistedstate",
+      "Image delivery tuned through @nuxt/image"
+    ],
+    "metric": "TMDB",
+    "metricLabel": "search + favourites",
+    "feature": false,
+    "live": "https://shashi1562.github.io/Movie-Explorer/",
+    "source": "https://github.com/shashi1562/Movie-Explorer",
+    "stars": 0,
+    "updated": "2025-08-28T15:19:57Z",
+    "order": 3
+  },
+  {
+    "id": "truth-dare",
+    "repo": "truth-dare",
+    "title": "Truth & Dare",
+    "mark": "TD",
+    "summary": "Spin-the-bottle, the web version. Spin, let it land, pick truth or dare, and get a random prompt — no install, no sign-up, built for passing a phone around.",
+    "tone": [
+      "#ff6b6b",
+      "#ffa15c"
+    ],
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "bullets": [
+      "CSS-driven spin animation with a weighted random landing",
+      "Randomised truth and dare prompt decks",
+      "Rotate-again loop so a round never stalls"
+    ],
+    "metric": "Zero deps",
+    "metricLabel": "pure HTML/CSS/JS",
+    "feature": false,
+    "live": "https://shashi1562.github.io/truth-dare/",
+    "source": "https://github.com/shashi1562/truth-dare",
+    "stars": 0,
+    "updated": "2025-08-13T03:32:56Z",
+    "order": 4
+  },
+  {
+    "id": "calculator",
+    "repo": "calculator",
+    "title": "Calculator",
+    "mark": "CA",
+    "summary": "A small, responsive Vue + TypeScript practice app — a calculator wired to a few public APIs that spin up a random identity, favourite dish and vehicle alongside it.",
+    "tone": [
+      "#1a9be6",
+      "#0f5fb4"
+    ],
+    "tech": [
+      "Vue 3",
+      "TypeScript",
+      "Vue Router",
+      "Vite"
+    ],
+    "bullets": [
+      "Typed component logic with vue-tsc in the build",
+      "Public APIs feeding randomised profile data",
+      "Responsive layout down to small phones"
+    ],
+    "metric": "Vue + TS",
+    "metricLabel": "practice build",
+    "feature": false,
+    "live": "https://shashi1562.github.io/calculator/",
+    "source": "https://github.com/shashi1562/calculator",
+    "stars": 0,
+    "updated": "2025-08-26T05:48:41Z",
+    "order": 5
+  }
+]
