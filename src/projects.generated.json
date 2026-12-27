@@ -122,5 +122,51 @@
     "stars": 0,
     "updated": "2025-08-13T03:32:56Z",
     "order": 4
+  },
+  {
+    "id": "mind-match",
+    "repo": "mind-match",
+    "title": "Mind Match",
+    "mark": "MM",
+    "summary": "Party game for 3-8 players: one of you writes a question and answers it, everyone else answers blind, and you score 2 points for every player who said what you said.",
+    "tone": [
+      "#1a9be6",
+      "#0f5fb4"
+    ],
+    "tech": [
+      "JavaScript"
+    ],
+    "bullets": null,
+    "metric": "JavaScript",
+    "metricLabel": "side project",
+    "feature": false,
+    "live": "https://shashi1562.github.io/mind-match/",
+    "source": "https://github.com/shashi1562/mind-match",
+    "stars": 0,
+    "updated": "2026-12-27T10:44:38Z",
+    "order": null
+  },
+  {
+    "id": "who-am-i",
+    "repo": "who-am-i",
+    "title": "Who Am I",
+    "mark": "WA",
+    "summary": "Pass-and-play party game for 3-8 people: guess which Telugu actor you are by asking the room yes/no questions. 100 actors, 315 films.",
+    "tone": [
+      "#5cd9ff",
+      "#8b6cff"
+    ],
+    "tech": [
+      "JavaScript"
+    ],
+    "bullets": null,
+    "metric": "JavaScript",
+    "metricLabel": "side project",
+    "feature": false,
+    "live": "https://shashi1562.github.io/who-am-i/",
+    "source": "https://github.com/shashi1562/who-am-i",
+    "stars": 0,
+    "updated": "2026-12-27T09:37:35Z",
+    "order": null
   }
 ]
