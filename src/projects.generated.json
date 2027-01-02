@@ -27,7 +27,7 @@
     "live": "https://shashi1562.github.io/cineguess/",
     "source": "https://github.com/shashi1562/cineguess",
     "stars": 0,
-    "updated": "2026-12-26T09:16:55Z",
+    "updated": "2027-01-01T17:18:52Z",
     "order": 1
   },
   {
@@ -64,6 +64,39 @@
     "order": 2
   },
   {
+    "id": "bluff",
+    "repo": "bluff",
+    "title": "Bluff",
+    "mark": "BL",
+    "summary": "The card game Cheat, played online or against bots. Claim a rank, lie about what you put down, and call anyone who you think is lying — the cards behind a claim stay sealed on the server until somebody calls it.",
+    "tone": [
+      "#8b6cff",
+      "#ffa15c"
+    ],
+    "tech": [
+      "Vue 3",
+      "Pinia",
+      "Firebase RTDB",
+      "Tailwind",
+      "Vitest"
+    ],
+    "bullets": [
+      "Online rooms over Firebase Realtime Database — share a code, play on any device",
+      "A claim's cards are sealed by database rules until a challenge unseals them, so no client can peek before calling",
+      "The whole rulebook is pure functions over a snapshot, driving the tests, the bots and the live rooms alike",
+      "Three bot difficulties reading the same public view a human gets, so they cannot cheat",
+      "Every place is played for — the game runs on past the first empty hand until one player holds everything"
+    ],
+    "metric": "146 tests",
+    "metricLabel": "rules engine",
+    "feature": false,
+    "live": "https://shashi1562.github.io/bluff/",
+    "source": "https://github.com/shashi1562/bluff",
+    "stars": 0,
+    "updated": "2027-01-02T11:18:04Z",
+    "order": 3
+  },
+  {
     "id": "Movie-Explorer",
     "repo": "Movie-Explorer",
     "title": "Movie Explorer",
@@ -92,7 +125,7 @@
     "source": "https://github.com/shashi1562/Movie-Explorer",
     "stars": 0,
     "updated": "2026-12-26T09:10:56Z",
-    "order": 3
+    "order": 4
   },
   {
     "id": "truth-dare",
@@ -121,7 +154,7 @@
     "source": "https://github.com/shashi1562/truth-dare",
     "stars": 0,
     "updated": "2025-08-13T03:32:56Z",
-    "order": 4
+    "order": 5
   },
   {
     "id": "mind-match",
@@ -129,29 +162,6 @@
     "title": "Mind Match",
     "mark": "MM",
     "summary": "Party game for 3-8 players: one of you writes a question and answers it, everyone else answers blind, and you score 2 points for every player who said what you said.",
-    "tone": [
-      "#1a9be6",
-      "#0f5fb4"
-    ],
-    "tech": [
-      "JavaScript"
-    ],
-    "bullets": null,
-    "metric": "JavaScript",
-    "metricLabel": "side project",
-    "feature": false,
-    "live": "https://shashi1562.github.io/mind-match/",
-    "source": "https://github.com/shashi1562/mind-match",
-    "stars": 0,
-    "updated": "2026-12-27T11:13:50Z",
-    "order": null
-  },
-  {
-    "id": "who-am-i",
-    "repo": "who-am-i",
-    "title": "Who Am I",
-    "mark": "WA",
-    "summary": "Pass-and-play party game for 3-8 people: guess which Telugu actor you are by asking the room yes/no questions. 100 actors, 315 films.",
     "tone": [
       "#5cd9ff",
       "#8b6cff"
@@ -163,10 +173,33 @@
     "metric": "JavaScript",
     "metricLabel": "side project",
     "feature": false,
+    "live": "https://shashi1562.github.io/mind-match/",
+    "source": "https://github.com/shashi1562/mind-match",
+    "stars": 0,
+    "updated": "2027-01-01T17:19:19Z",
+    "order": null
+  },
+  {
+    "id": "who-am-i",
+    "repo": "who-am-i",
+    "title": "Who Am I",
+    "mark": "WA",
+    "summary": "Pass-and-play party game for 3-8 people: guess which Telugu actor you are by asking the room yes/no questions. 100 actors, 315 films.",
+    "tone": [
+      "#42d392",
+      "#5cd9ff"
+    ],
+    "tech": [
+      "JavaScript"
+    ],
+    "bullets": null,
+    "metric": "JavaScript",
+    "metricLabel": "side project",
+    "feature": false,
     "live": "https://shashi1562.github.io/who-am-i/",
     "source": "https://github.com/shashi1562/who-am-i",
     "stars": 0,
-    "updated": "2026-12-27T09:37:35Z",
+    "updated": "2027-01-01T17:18:48Z",
     "order": null
   }
 ]

@@ -3,7 +3,7 @@
   "_comment": [
     "Drives the 'Built With AI' section. Run `npm run sync:projects` (CI does it daily).",
     "A repo shows up ONLY if it has a live link (homepage, or GitHub Pages) and is not in `deny`.",
-    "Any NEW repo you push with a live link is picked up automatically \u2014 no code change needed.",
+    "Any NEW repo you push with a live link is picked up automatically — no code change needed.",
     "`overrides` just polishes the copy for repos you care about; everything else falls back to GitHub metadata."
   ],
   "deny": [
@@ -21,7 +21,7 @@
       "feature": true,
       "title": "CineGuess",
       "mark": "CG",
-      "summary": "A cinema-themed multiplayer guessing game. Hangman rules, movie titles, 6 lives and a running clock \u2014 play a friend over a 6-character room code or take on the bot.",
+      "summary": "A cinema-themed multiplayer guessing game. Hangman rules, movie titles, 6 lives and a running clock — play a friend over a 6-character room code or take on the bot.",
       "tone": [
         "#42d392",
         "#5cd9ff"
@@ -35,7 +35,7 @@
       "metric": "Multiplayer",
       "metricLabel": "realtime game",
       "bullets": [
-        "Realtime rooms over Firebase Realtime Database \u2014 share a code, play on any device",
+        "Realtime rooms over Firebase Realtime Database — share a code, play on any device",
         "Bot opponent with two difficulty sub-modes",
         "Lives, streaks and a per-round timer driving the scoring",
         "Pinia stores keeping game state in sync across players"
@@ -60,19 +60,45 @@
         "Vitest"
       ],
       "metric": "Party game",
-      "metricLabel": "write \u00b7 vote \u00b7 score",
+      "metricLabel": "write · vote · score",
       "bullets": [
-        "Phase-driven rounds \u2014 write, vote, reveal \u2014 synced live across every player",
+        "Phase-driven rounds — write, vote, reveal — synced live across every player",
         "Installable PWA via vite-plugin-pwa, works offline-first on mobile",
         "Tailwind design system with confetti-driven reveal moments",
         "Unit tested with Vitest + Vue Test Utils"
       ]
     },
-    "Movie-Explorer": {
+    "bluff": {
       "order": 3,
+      "title": "Bluff",
+      "mark": "BL",
+      "summary": "The card game Cheat, played online or against bots. Claim a rank, lie about what you put down, and call anyone who you think is lying — the cards behind a claim stay sealed on the server until somebody calls it.",
+      "tone": [
+        "#8b6cff",
+        "#ffa15c"
+      ],
+      "tech": [
+        "Vue 3",
+        "Pinia",
+        "Firebase RTDB",
+        "Tailwind",
+        "Vitest"
+      ],
+      "metric": "146 tests",
+      "metricLabel": "rules engine",
+      "bullets": [
+        "Online rooms over Firebase Realtime Database — share a code, play on any device",
+        "A claim's cards are sealed by database rules until a challenge unseals them, so no client can peek before calling",
+        "The whole rulebook is pure functions over a snapshot, driving the tests, the bots and the live rooms alike",
+        "Three bot difficulties reading the same public view a human gets, so they cannot cheat",
+        "Every place is played for — the game runs on past the first empty hand until one player holds everything"
+      ]
+    },
+    "Movie-Explorer": {
+      "order": 4,
       "title": "Movie Explorer",
       "mark": "MX",
-      "summary": "A movie discovery app on the TMDB API \u2014 search, filter by genre and year, dig into details, and keep a favourites list that survives a refresh.",
+      "summary": "A movie discovery app on the TMDB API — search, filter by genre and year, dig into details, and keep a favourites list that survives a refresh.",
       "tone": [
         "#ffa15c",
         "#42d392"
@@ -93,10 +119,10 @@
       ]
     },
     "truth-dare": {
-      "order": 4,
+      "order": 5,
       "title": "Truth & Dare",
       "mark": "TD",
-      "summary": "Spin-the-bottle, the web version. Spin, let it land, pick truth or dare, and get a random prompt \u2014 no install, no sign-up, built for passing a phone around.",
+      "summary": "Spin-the-bottle, the web version. Spin, let it land, pick truth or dare, and get a random prompt — no install, no sign-up, built for passing a phone around.",
       "tone": [
         "#ff6b6b",
         "#ffa15c"
@@ -115,10 +141,10 @@
       ]
     },
     "calculator": {
-      "order": 5,
+      "order": 6,
       "title": "Calculator",
       "mark": "CA",
-      "summary": "A small, responsive Vue + TypeScript practice app \u2014 a calculator wired to a few public APIs that spin up a random identity, favourite dish and vehicle alongside it.",
+      "summary": "A small, responsive Vue + TypeScript practice app — a calculator wired to a few public APIs that spin up a random identity, favourite dish and vehicle alongside it.",
       "tone": [
         "#1a9be6",
         "#0f5fb4"
